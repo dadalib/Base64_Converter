@@ -24,3 +24,9 @@ Add drag‑and‑drop support (Windows)
 Convert multiple files at once
 Wrap this into a PowerShell or batch script
 Provide a GUI version
+
+================
+Pip Dependencies
+================
+
+pyinstaller==6.21.0
