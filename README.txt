@@ -9,3 +9,18 @@ python base64_converter.py decode document.b64 document.pdf
 ``
 Base64 → CSV
 python base64_converter.py decode data.b64 data.csv
+
+✅ Why this approach (IT-friendly)
+
+✔ No third‑party libraries
+✔ Works on Windows / Linux / macOS
+✔ Safe for large files
+✔ Easy to integrate in scripts, automation or ticket tooling
+✔ Clear error handling
+
+If you want, I can also:
+
+Add drag‑and‑drop support (Windows)
+Convert multiple files at once
+Wrap this into a PowerShell or batch script
+Provide a GUI version
