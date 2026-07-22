@@ -30,3 +30,17 @@ Pip Dependencies
 ================
 
 pyinstaller==6.21.0
+
+==================
+ico
+==================
+🚀 Option A — Fastest (online converter)
+Take any PNG (e.g. a simple icon like 🔐 or 📄)
+Upload to: 👉 https://convertico.com/
+Download the .ico
+
+===================
+Build 
+===================
+
+pyinstaller --onefile --clean --name Base64_Converter --icon=compact_pdf_binary_sync.ico --version-file=version.txt base64_converter.py

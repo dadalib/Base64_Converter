@@ -154,12 +154,14 @@ def main():
 
         # If it's a .b64 file → decode
         if input_path.suffix.lower() == ".b64":
-            output_path = input_path.with_suffix(".decoded")
+            #output_path = input_path.with_suffix(".decoded")
+            output_path = Path(str(input_path)[:-4])
             decode_file(input_path, output_path)
 
         # Otherwise → encode
         else:
-            output_path = input_path.with_suffix(".b64")
+            #output_path = input_path.with_suffix(".b64")
+            output_path = Path(str(input_path) + ".b64")
             encode_file(input_path, output_path)
 
         sys.exit(0)
